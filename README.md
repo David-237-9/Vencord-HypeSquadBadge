@@ -2,6 +2,10 @@
 
 Adds a slash command to change your Discord HypeSquad badge, since this option is no longer available through user settings.
 
+## Deprecated
+
+Unfortunately, this plugin is no longer functional due to Discord's recent changes to their API and internal modules.
+
 ## Disclaimer
 
 **This plugin is for testing purposes only. Its behavior goes against Discord's Terms of Service, so it should not be used in the official Discord app.**
